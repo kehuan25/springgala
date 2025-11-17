@@ -1,0 +1,1582 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2026春节联欢晚会 - 骏骏风驰,浩浩春潮</title>
+    <link rel="icon" type="image/png" href="春.png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;600;700&family=Noto+Sans+SC:wght@300;400;500;600;700&display=swap');
+
+        :root {
+            --chinese-red: #C8102E;
+            --gold: #FFD700;
+            --ink-black: #1a1a1a;
+            --warm-white: #FFF8F0;
+            --subtle-gray: #F5F5F5;
+            --festival-orange: #FF8C00;
+            --deep-red: #8B0000;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Noto Sans SC', sans-serif;
+            background: var(--warm-white);
+            color: var(--ink-black);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        /* Hero Section */
+        .hero {
+            position: relative;
+            height: 100vh;
+            background: linear-gradient(135deg, #C8102E 0%, #8B0000 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background-image: 
+                radial-gradient(circle at 20% 50%, rgba(255, 215, 0, 0.1) 0%, transparent 50%),
+                radial-gradient(circle at 80% 80%, rgba(255, 215, 0, 0.1) 0%, transparent 50%);
+            animation: shimmer 6s ease-in-out infinite;
+        }
+
+        @keyframes shimmer {
+            0%, 100% { opacity: 0.5; }
+            50% { opacity: 1; }
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 10;
+            text-align: center;
+            color: white;
+            padding: 0 20px;
+        }
+
+        .hero-title {
+            font-family: 'Noto Serif SC', serif;
+            font-size: clamp(3rem, 8vw, 6rem);
+            font-weight: 700;
+            margin-bottom: 1rem;
+            text-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+            animation: fadeInUp 1s ease-out;
+        }
+
+        .hero-subtitle {
+            font-family: 'Noto Serif SC', serif;
+            font-size: clamp(1.5rem, 3vw, 2.5rem);
+            font-weight: 400;
+            margin-bottom: 2rem;
+            opacity: 0.95;
+            animation: fadeInUp 1s ease-out 0.3s both;
+        }
+
+        .hero-countdown {
+            background: rgba(255, 255, 255, 0.15);
+            backdrop-filter: blur(10px);
+            padding: 2rem;
+            border-radius: 20px;
+            border: 2px solid rgba(255, 215, 0, 0.3);
+            display: inline-block;
+            animation: fadeInUp 1s ease-out 0.6s both;
+        }
+
+        .countdown-label {
+            font-size: 1.2rem;
+            margin-bottom: 1rem;
+            opacity: 0.9;
+        }
+
+        .countdown-timer {
+            font-size: clamp(2rem, 4vw, 3rem);
+            font-weight: 700;
+            font-family: 'Courier New', monospace;
+            letter-spacing: 2px;
+            color: var(--gold);
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* 优化后的灯笼样式 */
+        .lantern {
+            position: absolute;
+            width: 60px;
+            height: 90px;
+            z-index: 5;
+            animation: float 8s ease-in-out infinite;
+        }
+
+        .lantern-body {
+            position: absolute;
+            width: 100%;
+            height: 70px;
+            background: linear-gradient(135deg, #ff3333 0%, #cc0000 100%);
+            border-radius: 30px 30px 35px 35px;
+            box-shadow: 
+                0 0 20px rgba(255, 100, 0, 0.7),
+                inset 0 0 15px rgba(255, 215, 0, 0.4);
+            overflow: hidden;
+        }
+
+        .lantern-body::before {
+            content: '';
+            position: absolute;
+            top: 5px;
+            left: 5px;
+            right: 5px;
+            bottom: 5px;
+            border: 2px solid rgba(255, 215, 0, 0.6);
+            border-radius: 25px 25px 30px 30px;
+            box-shadow: inset 0 0 10px rgba(255, 215, 0, 0.3);
+        }
+
+        .lantern-body::after {
+            content: '';
+            position: absolute;
+            top: 15px;
+            left: 0;
+            right: 0;
+            height: 2px;
+            background: linear-gradient(90deg, transparent 0%, rgba(255, 215, 0, 0.8) 20%, rgba(255, 215, 0, 0.8) 80%, transparent 100%);
+        }
+
+        .lantern-top, .lantern-bottom {
+            position: absolute;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 70px;
+            height: 12px;
+            background: linear-gradient(90deg, #b8860b 0%, #ffd700 50%, #b8860b 100%);
+            border-radius: 5px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.3);
+        }
+
+        .lantern-top {
+            top: -10px;
+        }
+
+        .lantern-bottom {
+            bottom: -10px;
+        }
+
+        .lantern-tassel {
+            position: absolute;
+            bottom: -40px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 3px;
+            height: 35px;
+            background: linear-gradient(to bottom, #ffd700 0%, #b8860b 50%, #8b6914 100%);
+            border-radius: 2px;
+        }
+
+        .lantern-tassel::before {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 15px;
+            height: 15px;
+            background: linear-gradient(135deg, #ffd700 0%, #b8860b 100%);
+            border-radius: 50%;
+            box-shadow: 0 0 5px rgba(255, 215, 0, 0.7);
+        }
+
+        .lantern-tassel::after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 20px;
+            height: 10px;
+            background: linear-gradient(to bottom, rgba(255, 215, 0, 0.8) 0%, rgba(184, 134, 11, 0.6) 100%);
+            border-radius: 50%;
+            filter: blur(3px);
+        }
+
+        .lantern-light {
+            position: absolute;
+            top: 15px;
+            left: 15px;
+            right: 15px;
+            bottom: 15px;
+            background: radial-gradient(circle at center, rgba(255, 200, 0, 0.8) 0%, rgba(255, 100, 0, 0.4) 40%, transparent 70%);
+            border-radius: 20px;
+            animation: flicker 3s ease-in-out infinite alternate;
+            z-index: -1;
+        }
+
+        @keyframes float {
+            0%, 100% { 
+                transform: translateY(0) rotate(-2deg); 
+            }
+            25% { 
+                transform: translateY(-15px) rotate(1deg); 
+            }
+            50% { 
+                transform: translateY(-25px) rotate(3deg); 
+            }
+            75% { 
+                transform: translateY(-15px) rotate(1deg); 
+            }
+        }
+
+        @keyframes flicker {
+            0%, 100% { 
+                opacity: 0.7;
+                transform: scale(1);
+            }
+            50% { 
+                opacity: 0.9;
+                transform: scale(1.05);
+            }
+            75% {
+                opacity: 0.8;
+                transform: scale(0.98);
+            }
+        }
+
+        /* Navigation Bar */
+        .nav {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            padding: 1rem 2rem;
+            box-shadow: 0 2px 20px rgba(0, 0, 0, 0.1);
+            z-index: 1000;
+            transform: translateY(-100%);
+            transition: transform 0.3s ease;
+        }
+
+        .nav.visible {
+            transform: translateY(0);
+        }
+
+        .nav-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .nav-logo {
+            font-family: 'Noto Serif SC', serif;
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--chinese-red);
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+            list-style: none;
+        }
+
+        .nav-links a {
+            color: var(--ink-black);
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.3s ease;
+        }
+
+        .nav-links a:hover {
+            color: var(--chinese-red);
+        }
+
+        /* Container */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Section Styles */
+        section {
+            padding: 5rem 0;
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 4rem;
+        }
+
+        .section-title {
+            font-family: 'Noto Serif SC', serif;
+            font-size: clamp(2rem, 5vw, 3rem);
+            color: var(--chinese-red);
+            margin-bottom: 1rem;
+            position: relative;
+            display: inline-block;
+        }
+
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 60px;
+            height: 4px;
+            background: var(--gold);
+            border-radius: 2px;
+        }
+
+        .section-subtitle {
+            font-size: 1.1rem;
+            color: #666;
+            margin-top: 1.5rem;
+        }
+
+        /* 优化后的公告样式 - 使用春节传统色彩 */
+        .announcements-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 2rem;
+            margin-bottom: 3rem;
+        }
+
+        .announcement-card {
+            background: white;
+            border-radius: 20px;
+            padding: 2rem;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+            transition: all 0.3s ease;
+            border-top: 4px solid;
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .announcement-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: linear-gradient(90deg, transparent 0%, rgba(255,255,255,0.7) 50%, transparent 100%);
+        }
+
+        .announcement-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+        }
+
+        /* 不同类型卡片的主题色 - 使用春节传统色彩 */
+        .announcement-card.survey {
+            border-top-color: #C8102E;
+        }
+
+        .announcement-card.announcement {
+            border-top-color: #FFD700;
+        }
+
+        .announcement-card.registration {
+            border-top-color: #FF8C00;
+        }
+
+        .announcement-card.suggestion {
+            border-top-color: #8B0000;
+        }
+
+        .announcement-header {
+            display: flex;
+            align-items: flex-start;
+            gap: 1.2rem;
+        }
+
+        .announcement-icon {
+            width: 70px;
+            height: 70px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+            color: white;
+            flex-shrink: 0;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+            transition: all 0.3s ease;
+        }
+
+        .announcement-card:hover .announcement-icon {
+            transform: scale(1.1);
+        }
+
+        /* 不同类型卡片的图标背景色 - 使用春节传统色彩 */
+        .announcement-card.survey .announcement-icon {
+            background: linear-gradient(135deg, #C8102E, #8B0000);
+        }
+
+        .announcement-card.announcement .announcement-icon {
+            background: linear-gradient(135deg, #FFD700, #FFA500);
+        }
+
+        .announcement-card.registration .announcement-icon {
+            background: linear-gradient(135deg, #FF8C00, #FF4500);
+        }
+
+        .announcement-card.suggestion .announcement-icon {
+            background: linear-gradient(135deg, #8B0000, #660000);
+        }
+
+        .announcement-content {
+            flex: 1;
+        }
+
+        .announcement-title {
+            font-size: 1.5rem;
+            font-weight: 700;
+            margin-bottom: 0.8rem;
+            position: relative;
+            display: inline-block;
+        }
+
+        .announcement-title::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 40px;
+            height: 3px;
+            border-radius: 2px;
+            transition: width 0.3s ease;
+        }
+
+        /* 不同类型卡片的标题下划线 - 使用春节传统色彩 */
+        .announcement-card.survey .announcement-title::after {
+            background: #C8102E;
+        }
+
+        .announcement-card.announcement .announcement-title::after {
+            background: #FFD700;
+        }
+
+        .announcement-card.registration .announcement-title::after {
+            background: #FF8C00;
+        }
+
+        .announcement-card.suggestion .announcement-title::after {
+            background: #8B0000;
+        }
+
+        .announcement-card:hover .announcement-title::after {
+            width: 100%;
+        }
+
+        .announcement-text {
+            color: #666;
+            margin-bottom: 1.5rem;
+            line-height: 1.6;
+        }
+
+        .announcement-button {
+            color: white;
+            padding: 0.8rem 1.5rem;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            transition: all 0.3s ease;
+            align-self: flex-start;
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.3);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .announcement-button::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255,255,255,0.2), transparent);
+            transition: left 0.5s ease;
+        }
+
+        .announcement-button:hover {
+            transform: scale(1.05);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.4);
+        }
+
+        .announcement-button:hover::before {
+            left: 100%;
+        }
+
+        /* 不同类型卡片的按钮颜色 - 使用春节传统色彩 */
+        .announcement-card.survey .announcement-button {
+            background: linear-gradient(135deg, #C8102E, #8B0000);
+            box-shadow: 0 3px 10px rgba(200, 16, 46, 0.3);
+        }
+
+        .announcement-card.announcement .announcement-button {
+            background: linear-gradient(135deg, #FFD700, #FFA500);
+            box-shadow: 0 3px 10px rgba(255, 215, 0, 0.3);
+        }
+
+        .announcement-card.registration .announcement-button {
+            background: linear-gradient(135deg, #FF8C00, #FF4500);
+            box-shadow: 0 3px 10px rgba(255, 140, 0, 0.3);
+        }
+
+        .announcement-card.suggestion .announcement-button {
+            background: linear-gradient(135deg, #8B0000, #660000);
+            box-shadow: 0 3px 10px rgba(139, 0, 0, 0.3);
+        }
+
+        /* 重要公告卡片特殊样式 - 没有按钮 */
+        .announcement-card.announcement .announcement-text {
+            margin-bottom: 0;
+        }
+
+        .announcement-card.announcement::after {
+            content: 'NEW';
+            position: absolute;
+            top: 15px;
+            right: -30px;
+            background: #FFD700;
+            color: #8B0000;
+            padding: 5px 30px;
+            font-size: 0.8rem;
+            font-weight: 700;
+            transform: rotate(45deg);
+            box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+        }
+
+        /* Info Cards */
+        .info-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-bottom: 3rem;
+        }
+
+        .info-card {
+            background: white;
+            padding: 2rem;
+            border-radius: 20px;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+            border-top: 4px solid var(--chinese-red);
+            transition: all 0.3s ease;
+        }
+
+        .info-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+        }
+
+        .info-card-icon {
+            font-size: 2.5rem;
+            color: var(--chinese-red);
+            margin-bottom: 1rem;
+        }
+
+        .info-card-title {
+            font-size: 1.5rem;
+            font-weight: 600;
+            color: var(--chinese-red);
+            margin-bottom: 1rem;
+        }
+
+        .info-card-detail {
+            display: flex;
+            align-items: start;
+            margin-bottom: 0.8rem;
+            gap: 0.5rem;
+        }
+
+        .info-card-detail i {
+            color: var(--chinese-red);
+            margin-top: 0.3rem;
+        }
+
+        /* Feature Cards */
+        .feature-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 2rem;
+        }
+
+        .feature-card {
+            background: white;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+            transition: all 0.3s ease;
+            cursor: pointer;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+        }
+
+        .feature-icon {
+            height: 150px;
+            background: linear-gradient(135deg, var(--chinese-red), #8B0000);
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+            position: relative;
+        }
+
+        .feature-icon img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            position: absolute;
+            top: 0;
+            left: 0;
+        }
+
+        .feature-content {
+            padding: 1.5rem;
+            text-align: center;
+        }
+
+        .feature-title {
+            font-size: 1.3rem;
+            font-weight: 600;
+            color: var(--chinese-red);
+            margin-bottom: 0.5rem;
+        }
+
+        .feature-desc {
+            color: #666;
+            font-size: 0.95rem;
+        }
+
+        /* Activity Timeline */
+        .timeline {
+            position: relative;
+            padding: 2rem 0;
+        }
+
+        .timeline::before {
+            content: '';
+            position: absolute;
+            left: 50%;
+            top: 0;
+            bottom: 0;
+            width: 2px;
+            background: linear-gradient(to bottom, var(--chinese-red), var(--gold));
+            transform: translateX(-50%);
+        }
+
+        .timeline-item {
+            position: relative;
+            margin-bottom: 3rem;
+            width: 100%;
+            display: flex;
+            justify-content: center;
+        }
+
+        .timeline-content {
+            width: 45%;
+            background: white;
+            padding: 1.5rem;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+            transition: all 0.3s ease;
+        }
+
+        .timeline-item:nth-child(odd) .timeline-content {
+            margin-right: auto;
+            margin-left: 0;
+        }
+
+        .timeline-item:nth-child(even) .timeline-content {
+            margin-left: auto;
+            margin-right: 0;
+        }
+
+        .timeline-content:hover {
+            transform: scale(1.03);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+        }
+
+        .timeline-number {
+            position: absolute;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 50px;
+            height: 50px;
+            background: var(--chinese-red);
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+            font-size: 1.2rem;
+            box-shadow: 0 0 0 5px var(--warm-white), 0 0 0 8px var(--gold);
+            z-index: 1;
+        }
+
+        .timeline-title {
+            font-size: 1.3rem;
+            font-weight: 600;
+            color: var(--chinese-red);
+            margin-bottom: 0.5rem;
+        }
+
+        .timeline-desc {
+            color: #666;
+            font-size: 0.95rem;
+        }
+
+        /* Points Table */
+        .points-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .point-item {
+            background: white;
+            padding: 1.2rem;
+            border-radius: 12px;
+            box-shadow: 0 3px 15px rgba(0, 0, 0, 0.08);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            transition: all 0.3s ease;
+        }
+
+        .point-item:hover {
+            transform: translateX(5px);
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.12);
+        }
+
+        .point-name {
+            font-weight: 500;
+        }
+
+        .point-value {
+            background: linear-gradient(135deg, var(--chinese-red), #8B0000);
+            color: white;
+            padding: 0.3rem 0.8rem;
+            border-radius: 20px;
+            font-weight: 700;
+            font-size: 0.9rem;
+        }
+
+        /* Footer */
+        footer {
+            background: var(--ink-black);
+            color: white;
+            text-align: center;
+            padding: 3rem 0;
+            margin-top: 5rem;
+        }
+
+        footer p {
+            opacity: 0.8;
+            margin-bottom: 0.5rem;
+        }
+
+        /* Scroll to Top Button */
+        .scroll-top {
+            position: fixed;
+            bottom: 2rem;
+            right: 2rem;
+            width: 50px;
+            height: 50px;
+            background: var(--chinese-red);
+            color: white;
+            border: none;
+            border-radius: 50%;
+            font-size: 1.5rem;
+            cursor: pointer;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.3);
+            opacity: 0;
+            visibility: hidden;
+            transition: all 0.3s ease;
+            z-index: 999;
+        }
+
+        .scroll-top.visible {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        .scroll-top:hover {
+            background: #8B0000;
+            transform: translateY(-5px);
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none;
+            }
+
+            .announcements-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .timeline::before {
+                left: 20px;
+            }
+
+            .timeline-item {
+                justify-content: flex-start;
+                padding-left: 60px;
+            }
+
+            .timeline-content {
+                width: 100%;
+                margin: 0 !important;
+            }
+
+            .timeline-number {
+                left: 20px;
+                transform: none;
+            }
+
+            .feature-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .video-stats {
+                flex-direction: column;
+                gap: 1.5rem;
+            }
+            
+            /* 移动端灯笼调整 */
+            .lantern {
+                width: 45px;
+                height: 70px;
+            }
+            
+            .lantern-body {
+                height: 55px;
+            }
+            
+            /* 移动端公告样式调整 */
+            .announcement-header {
+                flex-direction: column;
+                align-items: center;
+                text-align: center;
+            }
+            
+            .announcement-button {
+                align-self: center;
+            }
+            
+            .announcement-title::after {
+                left: 50%;
+                transform: translateX(-50%);
+            }
+        }
+
+        /* Decorative Elements */
+        .decoration-cloud {
+            position: absolute;
+            opacity: 0.1;
+            pointer-events: none;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="nav" id="navbar">
+        <div class="nav-content">
+            <div class="nav-logo">春节联欢晚会</div>
+            <ul class="nav-links">
+                <li><a href="#about">活动信息</a></li>
+                <li><a href="#features">特色活动</a></li>
+                <li><a href="#schedule">活动安排</a></li>
+                <li><a href="#points">集卡活动</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <!-- 优化后的灯笼 -->
+        <div class="lantern" style="top: 15%; left: 10%; animation-delay: 0s;">
+            <div class="lantern-top"></div>
+            <div class="lantern-body">
+                <div class="lantern-light"></div>
+            </div>
+            <div class="lantern-bottom"></div>
+            <div class="lantern-tassel"></div>
+        </div>
+        
+        <div class="lantern" style="top: 25%; left: 85%; animation-delay: 1s;">
+            <div class="lantern-top"></div>
+            <div class="lantern-body">
+                <div class="lantern-light"></div>
+            </div>
+            <div class="lantern-bottom"></div>
+            <div class="lantern-tassel"></div>
+        </div>
+        
+        <div class="lantern" style="top: 70%; left: 15%; animation-delay: 2s;">
+            <div class="lantern-top"></div>
+            <div class="lantern-body">
+                <div class="lantern-light"></div>
+            </div>
+            <div class="lantern-bottom"></div>
+            <div class="lantern-tassel"></div>
+        </div>
+        
+        <div class="lantern" style="top: 60%; right: 10%; animation-delay: 3s;">
+            <div class="lantern-top"></div>
+            <div class="lantern-body">
+                <div class="lantern-light"></div>
+            </div>
+            <div class="lantern-bottom"></div>
+            <div class="lantern-tassel"></div>
+        </div>
+
+        <div class="hero-content">
+            <h1 class="hero-title">2026春节联欢晚会</h1>
+            <p class="hero-subtitle">骏骏风驰 · 浩浩春潮</p>
+            <div class="hero-countdown">
+                <div class="countdown-label">距离春节联欢晚会还有</div>
+                <div class="countdown-timer" id="countdown">计算中...</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Announcements Section -->
+        <section style="padding: 3rem 0;">
+            <div class="container">
+                <div class="announcements-grid">
+                    <!-- 调查问卷卡片 -->
+                    <div class="announcement-card survey">
+                        <div class="announcement-header">
+                            <div class="announcement-icon">
+                                <i class="fas fa-clipboard-list"></i>
+                            </div>
+                            <div class="announcement-content">
+                                <h3 class="announcement-title">调查问卷</h3>
+                                <p class="announcement-text">您的意见对我们很重要！请参与问卷调查，截止时间：2026年2月5日</p>
+                            </div>
+                        </div>
+                        <a href="https://v.wjx.cn/vm/OBWixm5.aspx" target="_blank" class="announcement-button">
+                            立即参与 <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+
+                    <!-- 重要公告卡片 -->
+                    <div class="announcement-card announcement">
+                        <div class="announcement-header">
+                            <div class="announcement-icon">
+                                <i class="fas fa-bullhorn"></i>
+                            </div>
+                            <div class="announcement-content">
+                                <h3 class="announcement-title">重要公告</h3>
+                                <p class="announcement-text">欢迎推荐活动创意！可投票选择是否将小学组与初中组分开举办。</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- 报名入口卡片 -->
+                    <div class="announcement-card registration">
+                        <div class="announcement-header">
+                            <div class="announcement-icon">
+                                <i class="fas fa-ticket-alt"></i>
+                            </div>
+                            <div class="announcement-content">
+                                <h3 class="announcement-title">报名入口</h3>
+                                <p class="announcement-text">点击下方按钮进入报名页面</p>
+                            </div>
+                        </div>
+                        <a href="https://www.wjx.top/vm/PiazqV7.aspx#" target="_blank" class="announcement-button">
+                            立即报名 <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                    
+                    <!-- 活动征集卡片 -->
+                    <div class="announcement-card suggestion">
+                        <div class="announcement-header">
+                            <div class="announcement-icon">
+                                <i class="fas fa-lightbulb"></i>
+                            </div>
+                            <div class="announcement-content">
+                                <h3 class="announcement-title">活动征集</h3>
+                                <p class="announcement-text">你有好的活动想法吗？快来告诉我们吧！</p>
+                            </div>
+                        </div>
+                        <a href="https://v.wjx.cn/vm/wmULuxU.aspx#" target="_blank" class="announcement-button">
+                            提交想法 <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 其余内容保持不变 -->
+        <!-- Added Info Section with activity details -->
+        <section id="about">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">活动信息</h2>
+                    <p class="section-subtitle">让我们一起迎接充满欢乐与温暖的春节联欢晚会</p>
+                </div>
+
+                <div class="info-grid">
+                    <div class="info-card">
+                        <div class="info-card-icon"><i class="fas fa-clock"></i></div>
+                        <h3 class="info-card-title">活动时间</h3>
+                        <div class="info-card-detail">
+                            <i class="fas fa-calendar"></i>
+                            <span><strong>活动日期：</strong>寒假第一天至第二天</span>
+                        </div>
+                        <div class="info-card-detail">
+                            <i class="fas fa-clock"></i>
+                            <span><strong>活动时间：</strong>15:00 - 18:30</span>
+                        </div>
+                        <div class="info-card-detail">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span><strong>举办地点：</strong>体育场中心圆圈位置</span>
+                        </div>
+                        <div class="info-card-detail">
+                            <i class="fas fa-info-circle"></i>
+                            <span><strong>场地安排：</strong>左边为小学组，右边为初中组</span>
+                        </div>
+                    </div>
+
+                    <div class="info-card">
+                        <div class="info-card-icon"><i class="fas fa-users"></i></div>
+                        <h3 class="info-card-title">小学组 (86班)</h3>
+                        <div class="info-card-detail">
+                            <i class="fas fa-user-friends"></i>
+                            <span><strong>名额：</strong>30人</span>
+                        </div>
+                        <div class="info-card-detail">
+                            <i class="fas fa-mobile-alt"></i>
+                            <span><strong>报名方式：</strong>通过线上链接报名</span>
+                        </div>
+                    </div>
+
+                    <div class="info-card">
+                        <div class="info-card-icon"><i class="fas fa-graduation-cap"></i></div>
+                        <h3 class="info-card-title">初中组 (275班)</h3>
+                        <div class="info-card-detail">
+                            <i class="fas fa-user-friends"></i>
+                            <span><strong>名额：</strong>20人</span>
+                        </div>
+                        <div class="info-card-detail">
+                            <i class="fas fa-school"></i>
+                            <span><strong>报名方式：</strong>通过线上链接报名</span>
+                        </div>
+                    </div>
+
+                    <div class="info-card">
+                        <div class="info-card-icon"><i class="fas fa-ticket-alt"></i></div>
+                        <h3 class="info-card-title">报名总览</h3>
+                        <div class="info-card-detail">
+                            <i class="fas fa-check-circle"></i>
+                            <span><strong>总名额：</strong>50人</span>
+                        </div>
+                        <div class="info-card-detail">
+                            <i class="fas fa-exclamation-circle"></i>
+                            <span><strong>报名上限：</strong>60人</span>
+                        </div>
+                        <div class="info-card-detail">
+                            <i class="fas fa-calendar-check"></i>
+                            <span><strong>报名时间：</strong>2026年1月20日-联欢会开始前一天</span>
+                        </div>
+                        <div class="info-card-detail">
+                            <i class="fas fa-lightbulb"></i>
+                            <span><strong>温馨提示：</strong>本次寒假可能会再举办（仅限小学组）</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 其余内容保持不变 -->
+        <!-- Added Features Section -->
+        <section id="features" style="background: var(--subtle-gray);">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">特色活动</h2>
+                    <p class="section-subtitle">精心策划的传统与现代结合的精彩活动</p>
+                </div>
+
+                <div class="feature-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <img src="1.png" alt="集卡活动">
+                        </div>
+                        <div class="feature-content">
+                            <h3 class="feature-title">集卡活动</h3>
+                            <p class="feature-desc">集齐12生肖卡片兑换新春大礼包，趣味满满</p>
+                        </div>
+                    </div>
+
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <img src="2.png" alt="新春文化节">
+                        </div>
+                        <div class="feature-content">
+                            <h3 class="feature-title">新春文化节</h3>
+                            <p class="feature-desc">写春联、写福字、剪窗花、做灯笼</p>
+                        </div>
+                    </div>
+
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <img src="3.png" alt="最强大脑联赛">
+                        </div>
+                        <div class="feature-content">
+                            <h3 class="feature-title">最强大脑联赛</h3>
+                            <p class="feature-desc">诗词飞花令、思维题、吉尼斯记录挑战</p>
+                        </div>
+                    </div>
+
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <img src="4.png" alt="解谜游戏">
+                        </div>
+                        <div class="feature-content">
+                            <h3 class="feature-title">解谜游戏</h3>
+                            <p class="feature-desc">乌合之众第一部沉浸式体验</p>
+                        </div>
+                    </div>
+
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <img src="5.png" alt="听歌识曲">
+                        </div>
+                        <div class="feature-content">
+                            <h3 class="feature-title">听歌识曲</h3>
+                            <p class="feature-desc">新春篇特别版，恭喜你发财~</p>
+                        </div>
+                    </div>
+
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <img src="6.png" alt="棋类比赛">
+                        </div>
+                        <div class="feature-content">
+                            <h3 class="feature-title">棋类比赛</h3>
+                            <p class="feature-desc">象棋、五子棋、围棋、国际象棋、军棋</p>
+                        </div>
+                    </div>
+
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <img src="7.png" alt="体育竞技">
+                        </div>
+                        <div class="feature-content">
+                            <h3 class="feature-title">体育竞技</h3>
+                            <p class="feature-desc">羽毛球、足球比赛，展现运动风采</p>
+                        </div>
+                    </div>
+
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <img src="8.png" alt="团队寻宝">
+                        </div>
+                        <div class="feature-content">
+                            <h3 class="feature-title">团队寻宝</h3>
+                            <p class="feature-desc">团队协作，寻找隐藏的新春宝藏</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Added Schedule Section with timeline -->
+        <section id="schedule">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">活动安排</h2>
+                    <p class="section-subtitle">两天精彩纷呈的活动等你来参加</p>
+                </div>
+
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-number">1</div>
+                        <div class="timeline-content">
+                            <h3 class="timeline-title">集卡活动</h3>
+                            <p class="timeline-desc">集生肖卡，赢取新春大礼包，通过参与各类活动获得集卡次数</p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item">
+                        <div class="timeline-number">2</div>
+                        <div class="timeline-content">
+                            <h3 class="timeline-title">新春文化节</h3>
+                            <p class="timeline-desc">写春联、写福字、剪窗花、做灯笼，体验传统文化魅力</p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item">
+                        <div class="timeline-number">3</div>
+                        <div class="timeline-content">
+                            <h3 class="timeline-title">最强大脑联赛</h3>
+                            <p class="timeline-desc">究竟谁才是最强大脑？诗词飞花令、思维题等你来挑战</p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item">
+                        <div class="timeline-number">4</div>
+                        <div class="timeline-content">
+                            <h3 class="timeline-title">解谜游戏</h3>
+                            <p class="timeline-desc">乌合之众第一部沉浸式剧情解谜</p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item">
+                        <div class="timeline-number">5</div>
+                        <div class="timeline-content">
+                            <h3 class="timeline-title">猜谜语</h3>
+                            <p class="timeline-desc">元宵猜谜语，考验你的智慧</p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item">
+                        <div class="timeline-number">6</div>
+                        <div class="timeline-content">
+                            <h3 class="timeline-title">听歌识曲"新春篇"</h3>
+                            <p class="timeline-desc">恭喜你发财~ 听旋律猜歌名</p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item">
+                        <div class="timeline-number">7</div>
+                        <div class="timeline-content">
+                            <h3 class="timeline-title">你来比划我来猜</h3>
+                            <p class="timeline-desc">年俗版特别企划，你能猜到吗？</p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item">
+                        <div class="timeline-number">8</div>
+                        <div class="timeline-content">
+                            <h3 class="timeline-title">象棋、五子棋比赛</h3>
+                            <p class="timeline-desc">楚河汉界上的博弈</p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item">
+                        <div class="timeline-number">9</div>
+                        <div class="timeline-content">
+                            <h3 class="timeline-title">国际象棋、围棋、军棋比赛</h3>
+                            <p class="timeline-desc">棋盘上的较量</p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item">
+                        <div class="timeline-number">10</div>
+                        <div class="timeline-content">
+                            <h3 class="timeline-title">羽毛球、足球比赛</h3>
+                            <p class="timeline-desc">运动竞技，展现风采</p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item">
+                        <div class="timeline-number">11</div>
+                        <div class="timeline-content">
+                            <h3 class="timeline-title">竹节人比赛</h3>
+                            <p class="timeline-desc">小学课本上的竹节人来了！</p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item">
+                        <div class="timeline-number">12</div>
+                        <div class="timeline-content">
+                            <h3 class="timeline-title">新年祈愿</h3>
+                            <p class="timeline-desc">彼此祝福，共迎新春</p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item">
+                        <div class="timeline-number">13</div>
+                        <div class="timeline-content">
+                            <h3 class="timeline-title">团队寻宝大冒险</h3>
+                            <p class="timeline-desc">组队寻宝，找到"福袋"或"元宝"</p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item">
+                        <div class="timeline-number">14</div>
+                        <div class="timeline-content">
+                            <h3 class="timeline-title">送春联活动</h3>
+                            <p class="timeline-desc">把春联送出去，传递新春祝福</p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item">
+                        <div class="timeline-number">15</div>
+                        <div class="timeline-content">
+                            <h3 class="timeline-title">你画我猜接力</h3>
+                            <p class="timeline-desc">这幅画画的到底是什么呢？</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Added Points Section with scoring rules -->
+        <section id="points" style="background: var(--subtle-gray);">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">集卡活动</h2>
+                    <p class="section-subtitle">参与活动获得集卡次数，集齐生肖卡兑换大礼包（请以实物为准）</p>
+                </div>
+
+                <div class="points-grid">
+                    <div class="point-item">
+                        <span class="point-name">写春联</span>
+                        <span class="point-value">+10</span>
+                    </div>
+                    <div class="point-item">
+                        <span class="point-name">写福字</span>
+                        <span class="point-value">+10</span>
+                    </div>
+                    <div class="point-item">
+                        <span class="point-name">剪窗花</span>
+                        <span class="point-value">+8</span>
+                    </div>
+                    <div class="point-item">
+                        <span class="point-name">表演魔术</span>
+                        <span class="point-value">+3</span>
+                    </div>
+                    <div class="point-item">
+                        <span class="point-name">表演节目（不少于1分钟）</span>
+                        <span class="point-value">+5</span>
+                    </div>
+                    <div class="point-item">
+                        <span class="point-name">为送春联活动做贡献</span>
+                        <span class="point-value">+5</span>
+                    </div>
+                    <div class="point-item">
+                        <span class="point-name">诗词飞花令接龙成功</span>
+                        <span class="point-value">+1</span>
+                    </div>
+                    <div class="point-item">
+                        <span class="point-name">每日签到</span>
+                        <span class="point-value">+3</span>
+                    </div>
+                    <div class="point-item">
+                        <span class="point-name">象棋对弈获胜</span>
+                        <span class="point-value">+8</span>
+                    </div>
+                    <div class="point-item">
+                        <span class="point-name">打羽毛球获胜</span>
+                        <span class="point-value">+8</span>
+                    </div>
+                    <div class="point-item">
+                        <span class="point-name">竹节人比赛获胜</span>
+                        <span class="point-value">+5</span>
+                    </div>
+                    <div class="point-item">
+                        <span class="point-name">成为最强大脑脑王</span>
+                        <span class="point-value">+10</span>
+                    </div>
+                    <div class="point-item">
+                        <span class="point-name">背将进酒</span>
+                        <span class="point-value">+3</span>
+                    </div>
+                    <div class="point-item">
+                        <span class="point-name">解谜互动游戏成功</span>
+                        <span class="point-value">+5</span>
+                    </div>
+                    <div class="point-item">
+                        <span class="point-name">为联欢会做贡献</span>
+                        <span class="point-value">+3</span>
+                    </div>
+                    <div class="point-item">
+                        <span class="point-name">现场编写倒计时代码</span>
+                        <span class="point-value">+10</span>
+                    </div>
+                    <div class="point-item">
+                        <span class="point-name">提了个玩乐主意</span>
+                        <span class="point-value">+3</span>
+                    </div>
+                    <div class="point-item">
+                        <span class="point-name">成语/诗句接龙祝福</span>
+                        <span class="point-value">+2</span>
+                    </div>
+                    <div class="point-item">
+                        <span class="point-name">新春寻宝找到宝物（限3次）</span>
+                        <span class="point-value">每次+1</span>
+                    </div>
+                    <div class="point-item">
+                        <span class="point-name">抢红包成功</span>
+                        <span class="point-value">+3</span>
+                    </div>
+                    <div class="point-item">
+                        <span class="point-name">猜谜语成功</span>
+                        <span class="point-value">+2</span>
+                    </div>
+                    <div class="point-item">
+                        <span class="point-name">春节习俗问答全对</span>
+                        <span class="point-value">+5</span>
+                    </div>
+                    <div class="point-item">
+                        <span class="point-name">方言拜年（每日限一次）</span>
+                        <span class="point-value">+4</span>
+                    </div>
+                    <div class="point-item">
+                        <span class="point-name">打破吉尼斯学校纪录</span>
+                        <span class="point-value">+3</span>
+                    </div>
+                    <div class="point-item">
+                        <span class="point-name">做手工</span>
+                        <span class="point-value">+5</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p><a href="terms.html" style="color: #FFD700; text-decoration: none;">参加条款</a> | <a href="points.html" style="color: #FFD700; text-decoration: none;">集卡活动条款</a> | © 2025 小浩子工作室 版权所有</p>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <button class="scroll-top" id="scrollTop">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <script>
+        // Countdown Timer - 修正时区问题
+        function updateCountdown() {
+            // 创建北京时间的目标日期
+            const targetDate = new Date('2026-02-04T15:00:00+08:00');
+            const now = new Date();
+            
+            // 计算时间差（毫秒）
+            const diff = targetDate - now;
+
+            if (diff <= 0) {
+                document.getElementById('countdown').textContent = '联欢会正在进行中！';
+                return;
+            }
+
+            const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+            const hours = Math.floor((diff % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+            const minutes = Math.floor((diff % (1000 * 60 * 60)) / (1000 * 60));
+            const seconds = Math.floor((diff % (1000 * 60)) / 1000);
+
+            document.getElementById('countdown').textContent =
+                `${days}天 ${hours.toString().padStart(2, '0')}:${minutes.toString().padStart(2, '0')}:${seconds.toString().padStart(2, '0')}`;
+        }
+
+        setInterval(updateCountdown, 1000);
+        updateCountdown();
+
+        // Navigation Bar Show/Hide
+        let lastScroll = 0;
+        const navbar = document.getElementById('navbar');
+
+        window.addEventListener('scroll', () => {
+            const currentScroll = window.pageYOffset;
+
+            if (currentScroll > 100) {
+                navbar.classList.add('visible');
+            } else {
+                navbar.classList.remove('visible');
+            }
+
+            lastScroll = currentScroll;
+        });
+
+        // Scroll to Top Button
+        const scrollTopBtn = document.getElementById('scrollTop');
+
+        window.addEventListener('scroll', () => {
+            if (window.pageYOffset > 300) {
+                scrollTopBtn.classList.add('visible');
+            } else {
+                scrollTopBtn.classList.remove('visible');
+            }
+        });
+
+        scrollTopBtn.addEventListener('click', () => {
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        });
+
+        // Smooth Scroll for Navigation Links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Intersection Observer for Animations
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -100px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+
+        // Observe all cards and timeline items
+        document.querySelectorAll('.info-card, .feature-card, .timeline-item, .announcement-card').forEach(el => {
+            el.style.opacity = '0';
+            el.style.transform = 'translateY(30px)';
+            el.style.transition = 'all 0.6s ease-out';
+            observer.observe(el);
+        });
+    </script>
+</body>
+</html>
